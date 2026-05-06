@@ -240,7 +240,7 @@ end)
 -- Keybind (Insert)
 UserInputService.InputBegan:Connect(function(input, gp)
     if gp then return end
-    if input.KeyCode == Enum.KeyCode.Insert then
+    if input.KeyCode == Enum.KeyCode.End then
         Main.Visible = not Main.Visible
         if Main.Visible then updateAnswers() end
     end
